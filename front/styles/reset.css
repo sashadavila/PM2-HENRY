@@ -1,0 +1,97 @@
+/* Reset CSS avanzado */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+/* Agrupa los elementos HTML5 para un estilo consistente */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+    display: block;
+}
+
+/* Ajusta la visualización de los contenedores */
+body {
+    line-height: 1;
+}
+ol, ul {
+    list-style: none;
+}
+blockquote, q {
+    quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+    content: '';
+    content: none;
+}
+
+/* Ajustes para las tablas */
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* Ajustes de tipografía */
+body, input, button, textarea, select {
+    font-family: sans-serif; /* Cambia a la fuente que prefieras */
+}
+
+/* Ajuste de la apariencia de botones y formularios */
+button, input, select, textarea {
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    font: inherit;
+    line-height: normal;
+    color: inherit;
+    overflow: visible;
+}
+
+/* Alineación de formularios y otros elementos */
+input[type="text"], input[type="password"], input[type="email"],
+input[type="number"], input[type="tel"], input[type="url"], 
+textarea {
+    box-sizing: border-box;
+}
+
+/* Quitar las decoraciones de enlaces */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Resetear imagenes para que se comporten correctamente */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Resetear la caja de contenido */
+* {
+    box-sizing: border-box;
+}
+
+/* Eliminar los estilos predeterminados de los formularios */
+input[type="search"] {
+    -webkit-appearance: none;
+    appearance: none;
+}
